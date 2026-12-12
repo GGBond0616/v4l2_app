@@ -1,0 +1,15 @@
+# Executable files
+/uvc_to_jpg
+/uvc_to_lcd
+/mipi_to_yuv
+
+# Captured images
+/photos/
+/photos_test/
+*.jpg
+*.yuv
+
+# Build files
+*.o
+/build-make/
+/build-cmake/
